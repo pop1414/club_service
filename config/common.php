@@ -72,4 +72,17 @@ function hash_password($password) {
 function verify_password($password, $hash) {
     return password_verify($password, $hash);
 }
+
+function require_login() {
+    if (!isset($_SESSION['user_id'])) {
+        response(401, '请先登录');
+    }
+}
+
+function require_admin() {
+    require_login();
+    if (empty($_SESSION['is_admin'])) {
+        response(403, '无权限');
+    }
+}
 ?>
