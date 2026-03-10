@@ -1,0 +1,29 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# PHP / Composer
+vendor/
+composer.lock
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment / secrets
+.env
+.env.*
+
+# Uploads (keep directory, ignore user files)
+uploads/*
+!uploads/.gitkeep
