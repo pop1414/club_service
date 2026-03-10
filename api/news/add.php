@@ -2,6 +2,7 @@
 require_once __DIR__ . '/../../config/common.php';
 
 require_method('POST');
+require_admin();
 
 $title = get_post_param('title');
 $content = get_post_param('content');
