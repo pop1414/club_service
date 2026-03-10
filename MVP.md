@@ -82,7 +82,7 @@ club_service/ （项目根目录，放在XAMPP/htdocs下）
 │   └── common.php           # 全局配置（Session+通用函数）
 ├── api/                     # 后端接口文件夹
 │   ├── user/                # 用户模块接口
-│   │   ├── verify_code_api.php  # 验证码生成/验证
+│   │   ├── get_verify_code.php  # 验证码生成/验证
 │   │   ├── register.php         # 用户注册
 │   │   └── login.php            # 用户登录
 │   ├── news/                # 新闻模块接口
@@ -109,7 +109,7 @@ club_service/ （项目根目录，放在XAMPP/htdocs下）
 
 ### 1. 验证码接口
 
-- 接口路径：`/api/user/verify_code_api.php`
+- 接口路径：`/api/user/get_verify_code.php`
 - 请求方式：GET（生成）/POST（验证）
 - 生成验证码参数：`action=generate`
 - 验证验证码参数：`action=check&verify_code=用户输入的4位数字`
